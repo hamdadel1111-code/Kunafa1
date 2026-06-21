@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر كنافة الرقمي - اطلب مباشرة</title>
+    <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+          background-color: #fcf8f2;
+          color: #333;
+          padding: 20px;
+        }
+
+        header {
+          text-align: center;
+          padding: 40px 20px;
+          background: linear-gradient(135deg, #e67e22, #d35400);
+          color: white;
+          border-radius: 15px;
+          margin-bottom: 30px;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+          font-size: 2.5rem;
+          margin-bottom: 10px;
+        }
+
+        header p {
+          font-size: 1.1rem;
+          opacity: 0.9;
+        }
+
+        /* حاوية البطاقات */
+        .gallery-container {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 25px;
+          max-width: 1200px;
+          margin: 0 auto;
+        }
+
+        /* كارت الكنافة */
+        .kunafa-card {
+          background-color: white;
+          border-radius: 12px;
+          overflow: hidden;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+          transition: transform 0.3s ease;
+          display: flex;
+          flex-direction: column;
+        }
+
+        .kunafa-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .image-wrapper {
+          width: 100%;
+          height: 220px;
+          overflow: hidden;
+          background-color: #f0f0f0;
+        }
+
+        .image-wrapper img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+
+        .card-content {
+          padding: 20px;
+          text-align: center;
+          display: flex;
+          flex-direction: column;
+          flex-grow: 1;
+        }
+
+        .card-content h3 {
+          font-size: 1.3rem;
+          color: #d35400;
+          margin-bottom: 10px;
+        }
+
+        .card-price {
+          font-size: 1.1rem;
+          font-weight: bold;
+          color: #e67e22;
+          background-color: #fff5eb;
+          padding: 8px 12px;
+          border-radius: 20px;
+          display: inline-block;
+          margin-bottom: 15px;
+          align-self: center;
+        }
+
+        /* تنسيق حقل إدخال الاسم */
+        .user-name-input {
+          width: 100%;
+          padding: 10px;
+          margin-bottom: 15px;
+          border: 2px solid #ffdcb8;
+          border-radius: 8px;
+          font-size: 0.95rem;
+          outline: none;
+          transition: border-color 0.3s;
+          text-align: center;
+        }
+
+        .user-name-input:focus {
+          border-color: #e67e22;
+        }
+
+        /* زر الشراء */
+        .buy-btn {
+          background-color: #e67e22;
+          color: white;
+          border: none;
+          padding: 12px 20px;
+          font-size: 1rem;
+          font-weight: bold;
+          border-radius: 8px;
+          cursor: pointer;
+          width: 100%;
+          transition: background-color 0.3s;
+        }
+
+        .buy-btn:hover {
+          background-color: #d35400;
+        }
+
+        footer {
+          text-align: center;
+          margin-top: 50px;
+          padding: 20px;
+          color: #777;
+          font-size: 0.9rem;
+          border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>مجلة كنافة الرقمية</h1>
+        <p>اكتب اسمك واطلب صنفك المفضل مباشرة عبر الواتساب</p>
+    </header>
+
+    <main class="gallery-container">
+
+        <div class="kunafa-card">
+            <div class="image-wrapper">
+                <img src="images/kunafa-lotus.png" alt="كنافة بالقشطة">
+            </div>
+            <div class="card-content">
+                <h3>كنافة بالقشطة والبستاشيو</h3>
+                <div class="card-price">السعر: 38.00 ر.س</div>
+                <input type="text" class="user-name-input" placeholder="الاسم: أدخل اسمك هنا" required>
+                <button class="buy-btn">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="kunafa-card">
+            <div class="image-wrapper">
+                <img src="images/kunafa-nutella-slice.png" alt="كنافة باللوتس">
+            </div>
+            <div class="card-content">
+                <h3>كنافة باللوتس</h3>
+                <div class="card-price">السعر: 50.00 ر.س</div>
+                <input type="text" class="user-name-input" placeholder="الاسم: أدخل اسمك هنا" required>
+                <button class="buy-btn">اطلب الآن</button>
+            </div>
+        </div>
+
+        <div class="kunafa-card">
+            <div class="image-wrapper">
+                <img src="images/kunafa-nabulsia-cheese.png" alt="شريحة نوتيلا">
+            </div>
+            <div class="card-content">
+                <h3>شريحة كنافة بالنوتيلا</h3>
+                <div class="card-price">السعر: 18.00 ر.س</div>
+                <input type="text" class="user-name-input" placeholder="الاسم: أدخل اسمك هنا" required>
+                <button class="buy-btn">اطلب الآن</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 مجلة كنافة - جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        const buttons = document.querySelectorAll('.buy-btn');
+
+        buttons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                const card = e.target.closest('.kunafa-card');
+                const title = card.querySelector('h3').innerText;
+                const price = card.querySelector('.card-price').innerText;
+                
+                // جلب الاسم الذي كتبه المستخدم في هذا الكارت تحديداً
+                const clientName = card.querySelector('.user-name-input').value.trim();
+
+                // التحقق من أن العميل كتب اسمه قبل إرسال الطلب
+                if (clientName === "") {
+                    alert("فضلاً، يرجى كتابة اسمك في الحقل المخصص قبل الطلب.");
+                    card.querySelector('.user-name-input').focus();
+                    return;
+                }
+
+                // رقم الواتساب الخاص بك بالصيغة الدولية
+                const your_whatsapp_number = "967730515098"; 
+                
+                // تنسيق الرسالة لتصلك بالشكل المطلوب
+                const message_text = `مرحباً، لدي طلب جديد:\n\nالاسم: ${clientName}\nالنوع: ${title}\n${price}`;
+                
+                // ترميز النص ليتوافق مع روابط الويب
+                const encoded_message = encodeURIComponent(message_text);
+                
+                // إنشاء رابط التوجيه المباشر
+                const whatsapp_url = `https://wa.me/${your_whatsapp_number}?text=${encoded_message}`;
+                
+                // فتح الواتساب في نافذة جديدة
+                window.open(whatsapp_url, '_blank');
+            });
+        });
+    </script>
+
+</body>
+</html>
